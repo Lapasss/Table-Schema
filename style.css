@@ -1,0 +1,58 @@
+div {
+     display: flex;
+    height: 90px;
+    width: 90px;
+    background-color: green;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+}
+
+
+
+#time {
+    border-bottom: 2px solid white;
+}
+table{
+   
+    color: white;
+    padding: 10px;
+    background-color: black;
+    border-radius: 20px;
+    border: 5px solid gray;
+    font-size: 20px;
+}
+
+
+.Ma {
+    background-color: red;
+}
+
+.Fy {
+    background-color: blue;
+}
+
+.Id {
+    background-color: brown;
+}
+
+.Ke {
+    background-color: rgb(111, 198, 169);
+}
+
+.Re {
+    background-color: orange;
+}
+
+.Hi {
+    background-color: goldenrod;
+}
+
+.Sh {
+    background-color: gold;
+}
+
+.Mu {
+    background-color: blueviolet;
+}
